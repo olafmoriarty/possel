@@ -5,10 +5,10 @@ function App() {
   return (
     <>
 		<header>
-			<h1>Pøssel.no</h1>
+			<h1 className="omriss"><span className="domenenamn">Pøssel</span><span className="tld">.no</span></h1>
 		</header>
     </>
   )
 }
 
-export default App
+export default App;

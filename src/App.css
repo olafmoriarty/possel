@@ -1,12 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Passero+One&display=swap');
+
+* {
+	margin: 0;
+}
+
 :root {
+	color-scheme: light dark;
+
 	--svart: #020402;
 	--kvit: #fef9ff;
 	--link: #758173;
 	--aksent: #6f2bbd;
 	--feil: #a53f2b;
+
+	--tekstfarge: light-dark(var(--svart), var(--kvit));
+	--bakgrunnsfarge: light-dark(var(--kvit), var(--svart));
+}
+
+.omriss {
+	text-shadow: -1px -1px 0 var(--tekstfarge),
+		-1px 1px 0 var(--tekstfarge),
+		1px -1px 0 var(--tekstfarge),
+		1px 1px 0 var(--tekstfarge);
 }
 
 body {
-	background: var(--kvit);
-	color: var(--svart);
+	background: var(--bakgrunnsfarge);
+	color: var(--tekstfarge);
+	font-family: 'Passero One', sans-serif;
+}
+
+header {
+	padding: 1rem;
+	text-align: center;
+}
+
+h1 {
+	font-size: clamp(3rem, 10vw, 6rem);
+}
+
+h1 .domenenamn {
+	text-transform: uppercase;
+	color: var(--aksent);
+}
+h1 .tld {
+	font-size: .6em;
+	color: var(--link);
 }
