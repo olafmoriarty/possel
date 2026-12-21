@@ -1,0 +1,12 @@
+:root {
+	--svart: #020402;
+	--kvit: #fef9ff;
+	--link: #758173;
+	--aksent: #6f2bbd;
+	--feil: #a53f2b;
+}
+
+body {
+	background: var(--kvit);
+	color: var(--svart);
+}
