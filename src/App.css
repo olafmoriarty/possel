@@ -1,7 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Passero+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Passero+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 * {
 	margin: 0;
+	box-sizing: border-box;
 }
 
 :root {
@@ -27,23 +28,74 @@
 body {
 	background: var(--bakgrunnsfarge);
 	color: var(--tekstfarge);
-	font-family: 'Passero One', sans-serif;
+	padding: 1rem;
+	font-family: Roboto, sans-serif;
+}
+
+a {
+	color: var(--link);
 }
 
 header {
-	padding: 1rem;
 	text-align: center;
+	margin-bottom: 1rem;
+}
+
+h1, h2 {
+	font-family: 'Passero One', sans-serif;
+	color: var(--aksent);
 }
 
 h1 {
 	font-size: clamp(3rem, 10vw, 6rem);
 }
 
+h2 {
+	text-align: center;
+	font-size: clamp(2rem, 5vw, 4rem);
+}
+
 h1 .domenenamn {
 	text-transform: uppercase;
-	color: var(--aksent);
 }
 h1 .tld {
 	font-size: .6em;
 	color: var(--link);
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+	align-items: center;
+}
+
+.spillrutenett {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+	gap: 1rem;
+	max-width: min(1200px, 100vw);
+	margin: 1rem auto;
+}
+
+.spillrutenett a {
+	display:  block;
+	padding: 1rem;
+	aspect-ratio: 16 / 9;
+	border: solid 2px currentcolor;
+	border-radius: .5rem;
+	color: var(--tekstfarge);
+}
+
+.annonseboks {
+	outline: solid 2px #0000ff;
+	min-height: 1rem;
+	width: 100%;
+	text-align:  center;
+}
+
+@media screen and (max-width: 800px) {
+	.dagens-spill {
+		order: -1;
+	}	
 }
