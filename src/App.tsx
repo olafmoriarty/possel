@@ -9,16 +9,10 @@ function App() {
 			<h1 className="omriss"><span className="domenenamn">Pøssel</span><span className="tld">.no</span></h1>
 		</header>
 		<main>
-			<Annonse />
+			<Annonse slot="3417099151" />
 			<section className="dagens-spill">
 				<h2 className="omriss">Dagens spill</h2>
 				<nav className="spillrutenett">
-					<a href="">Test</a>
-					<a href="">Test</a>
-					<a href="">Test</a>
-					<a href="">Test</a>
-					<a href="">Test</a>
-					<a href="">Test</a>
 				</nav>
 			</section>
 		</main>
