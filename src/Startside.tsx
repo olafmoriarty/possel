@@ -9,7 +9,9 @@ const Startside = () => {
 		<section className="dagens-spill">
 			<h2 className="omriss">Dagens spill</h2>
 			<nav className="spillrutenett">
-				{Object.keys(spill).map(sp => <Link to={`/${spill[sp].slug}/`} key={sp}>{spill[sp].navn}</Link>)}
+				{Object.keys(spill).map(sp => <Link to={`/${spill[sp].slug}/`} key={sp}>
+					<div className="sladdactle-logo">{spill[sp].navn}</div>
+				</Link>)}
 			</nav>
 		</section>
 	);

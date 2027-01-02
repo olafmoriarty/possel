@@ -96,7 +96,11 @@ main {
 }
 
 .spillrutenett a {
-	display:  block;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-decoration: none;
+	justify-content: center;
 	padding: 1rem;
 	aspect-ratio: 16 / 9;
 	border: solid 2px currentcolor;
@@ -152,5 +156,70 @@ main {
 			box-shadow: .25rem .25rem .25rem var(--tekstfarge);
 			letter-spacing: .1rem;
 		}
+	}
+}
+
+/* SLADDACTLE-LOGO */
+
+h2.sladdactle-logo {
+	font-size: clamp(3rem, 10vw, 6rem);
+	margin: 0 auto 2rem;
+	animation-duration: 10s;
+}
+
+.spillrutenett .sladdactle-logo {
+	font-size: 2rem;
+	font-family: monospace;
+	transition-duration: 0;
+	background: oklch(from var(--tekstfarge) l c h / .1);
+	padding: .2em;
+	animation-duration: 3s;
+}
+
+h2.sladdactle-logo, .spillrutenett a:hover .sladdactle-logo {
+	font-family: monospace;
+	color: var(--tekstfarge);
+	font-weight: bold;
+	color: var(--tekstfarge);
+	padding: .2em;
+	animation-name: sladdactle;
+	animation-timing-function: linear;
+	animation-fill-mode: both;
+	transform-origin: left;
+	width: fit-content;
+}
+
+@keyframes sladdactle {
+	0% {
+		background: var(--tekstfarge);
+		color: var(--tekstfarge);
+		transform: scaleX(0);
+	}
+
+	20% {
+		background: var(--tekstfarge);
+		color: var(--tekstfarge);
+		transform: scaleX(1);
+	}
+
+	25%, 35% {
+		color: oklch(from var(--bakgrunnsfarge) l c h / .2);
+		background: var(--tekstfarge);
+	}
+
+	30%, 40% {
+		color: var(--tekstfarge);
+		background: var(--tekstfarge);
+	}
+
+	95% {
+		background: oklch(from var(--tekstfarge) l c h / .1);
+		color: var(--tekstfarge);
+		text-shadow: none;
+	}
+
+	100% {
+		color: var(--aksent);
+		background: oklch(from var(--tekstfarge) l c h / .1);
 	}
 }
