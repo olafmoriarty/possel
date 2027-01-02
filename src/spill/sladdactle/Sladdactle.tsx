@@ -9,6 +9,7 @@ const Sladdactle = () => {
 					<li><a href="">Dagens</a></li>
 					<li><a href="">Arkiv</a></li>
 					<li><a href="">Evighetsmodus</a></li>
+					<li><a href="">Hjelp</a></li>
 				</ul>
 			</nav>
 		</section>

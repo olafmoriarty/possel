@@ -2,13 +2,14 @@ h2.sladdactle-logo {
 	font-family: monospace;
 	font-size: clamp(3rem, 10vw, 6rem);
 	color: var(--tekstfarge);
-	margin-bottom: 2rem;
+	margin: 0 auto 2rem;
 	padding: 1rem;
 	animation-name: sladdactle;
 	animation-duration: 10s;
 	animation-timing-function: linear;
 	animation-fill-mode: both;
 	transform-origin: left;
+	width: fit-content;
 }
 
 @keyframes sladdactle {

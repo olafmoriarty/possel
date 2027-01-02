@@ -3,6 +3,7 @@
 * {
 	margin: 0;
 	box-sizing: border-box;
+	transition-duration: .25s;
 }
 
 :root {
@@ -10,12 +11,16 @@
 
 	--svart: #020402;
 	--kvit: #fef9ff;
-	--link: #758173;
-	--aksent: #6f2bbd;
+	--link-basis: #758173;
+	--aksent-basis: #6f2bbd;
 	--feil: #a53f2b;
 
 	--tekstfarge: light-dark(var(--svart), var(--kvit));
 	--bakgrunnsfarge: light-dark(var(--kvit), var(--svart));
+	--aksent: light-dark(var(--aksent-basis), oklch(from var(--aksent-basis) calc(l * 1.25) c h));
+	--link: light-dark(var(--link-basis), oklch(from var(--link-basis) calc(l * 1.25) c h));
+
+	--knapp: oklch(from var(--link) calc(l * 1.25) c h);
 }
 
 .omriss {
@@ -48,6 +53,13 @@ h1, h2 {
 
 h1 {
 	font-size: clamp(3rem, 10vw, 6rem);
+	view-transition-name: h1Pøssel;
+}
+
+h1 a {
+	font: inherit;
+	color: inherit;
+	text-decoration: inherit;
 }
 
 body:has(.spill) h1 {
@@ -98,8 +110,47 @@ main {
 	text-align:  center;
 }
 
+.spill {
+	width: 100%;
+}
+
 @media screen and (max-width: 800px) {
 	.spill, .dagens-spill {
 		order: -1;
 	}	
+}
+
+.spillmeny ul {
+	display: flex;
+	gap: 1rem;
+	list-style-type: none;
+	flex-direction: column;
+	align-items: center;
+	padding: 0;
+
+	li {
+		border: solid 1px var(--tekstfarge);
+		background: var(--knapp);
+		color: contrast-color(var(--knapp));
+		width: min(80%, 40rem);
+		border-radius: .5rem;
+		text-align: center;
+		transition-property: background, box-shadow, letter-spacing;
+
+		a {
+			display: block;
+			color: inherit;
+			font-weight: bold;
+			text-decoration: none;
+			padding: 1rem;
+			text-transform: uppercase;
+		}
+
+		&:has(a:hover) {
+			background: var(--aksent);
+			color: contrast-color(var(--aksent));
+			box-shadow: .25rem .25rem .25rem var(--tekstfarge);
+			letter-spacing: .1rem;
+		}
+	}
 }
