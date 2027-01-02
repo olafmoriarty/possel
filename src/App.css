@@ -94,7 +94,7 @@ main {
 }
 
 @media screen and (max-width: 800px) {
-	.dagens-spill {
+	.spill, .dagens-spill {
 		order: -1;
 	}	
 }
